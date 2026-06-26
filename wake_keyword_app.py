@@ -6,7 +6,7 @@ from scipy.io.wavfile import write
 from openwakeword.model import Model
 import openwakeword
 from faster_whisper import WhisperModel
-import pyttsx3
+# import pyttsx3 # enable this if require server to talk back
 import socket
 
 # there is an known issue with pyttsx3 2.90 on Windows where it can cause crashes. Downgrading to 2.71 seems to fix it:
@@ -29,7 +29,9 @@ KEYWORDS = {
     "pause": ["pause", "hold"],
     "next": ["next", "skip"],
     "previous": ["previous", "back"],
-    'fetch': ['fetch', 'get', 'bring']
+    "fetch": ['fetch', 'get', 'bring'],
+    "release":["release"]
+
 }
 #region Prep
 #-----------------------------
